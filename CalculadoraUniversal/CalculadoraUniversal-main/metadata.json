@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora Universal",
+  "description": "Calculadora universal incluindo conversor de unidades, cálculos de tempo, porcentagem, impostos e simulador de empréstimos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
